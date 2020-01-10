@@ -9,6 +9,7 @@ Comprobar que funciona correctamente.
 Se tendrá que crear un método en el cual deberemos calcular el valor mínimo de nuestro array.
 
 Queremos que nos devuelva un mensaje en el que ponga "El valor mínimo es (ValorNumeroMínimo)"
+
 El método deberá llamarse: NumeroMin();
 Comprobar que funciona correctamente.
 
