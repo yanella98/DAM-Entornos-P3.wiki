@@ -12,4 +12,4 @@ Y lo que queremos que nos devuelva sería:
 "El nombre en minúscula es: (NombreMinúscula)"
 "El nombre en mayúscula es: (NombreMiyúscula)"
 
-Para esta mejora deberemos meterla en dos métodos uno para el cambio en mayúscula y otro para minúscula. El nombre del método será elección del programador.
+Para esta mejora deberemos meterla en un único metedo para el cambio en mayúscula y minúscula. El nombre del método será elección del programador.
