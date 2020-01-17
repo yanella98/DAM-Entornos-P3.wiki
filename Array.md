@@ -17,7 +17,7 @@ Comprobar que funciona correctamente.
 **Mejora 3: Calcular la mediana**
 Se tendrá que crear un método en el cual deberemos calcular el valor de la mediana de nuestro array.
 
-Queremos que nos devuelva un mensaje en el que ponga "La mediana es: (ValorNumeroMínimo)".
+Queremos que nos devuelva un mensaje en el que ponga "La mediana es: (ValorMediana)".
 
 El método deberá llamarse: Mediana().
 Comprobar que funciona correctamente.
