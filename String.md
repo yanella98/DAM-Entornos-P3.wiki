@@ -1,4 +1,4 @@
-****Mejora 7: ****Calcular longitud de un nombre.****
+**Mejora 7: Calcular longitud de un nombre.**
 Queremos que nos calcule cual es la longitud de un nombre. Para ello deberemos pedir el nombre al usuario y luego calcular su longitud.
 
 Por lo que nos va a devolver un mensaje en el que ponga "La longitud del (VariableNombre) es (LongitudNombre)"
